@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lghani Travel - Exclusive Journey</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="assets/logo-lghani.png" alt="Lghani Travel Logo" class="logo-img">
+            </div>
+        </div>
+
+        <div class="nav-center">
+            <ul class="nav-links">
+                <li><a class="nav-link" href="#home">Home</a></li>
+                <li><a class="nav-link" href="#about">About</a></li>
+                <li><a class="nav-link" href="#profile">Our Profile</a></li>
+                <li><a class="nav-link" href="#message">Message Us</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-right">
+            <div class="socials">
+                <a class="social-btn" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a class="social-btn" href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a class="social-btn" href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="content-inner">
+                <h1 id="welcome-message">Hi **[Nama]**, Welcome To Lghani Travel</h1>
+                <p class="hero-subtitle">Jelajahi Dunia dengan Gaya. Pengalaman Perjalanan Eksklusif.</p>
+                
+                <div class="banner-placeholder">
+                    <img src="assets/img-travel.png" alt="Banner Travel Lghani" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="headquarter" class="headquarter-section">
+            <div class="content-inner">
+                <h2>Our Headquarter</h2>
+                <div class="locations-carousel">
+                    </div>
+                <div class="carousel-nav">
+                    <button class="nav-btn prev-btn">&#10094;</button>
+                    <button class="nav-btn next-btn">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="content-inner">
+                <h2>About The Company</h2>
+                <div class="about-content">
+                    <h3>Visi & Misi Kami</h3>
+                    <div class="vision-mission">
+                        <div class="vision-card">
+                            <h4>Visi:</h4>
+                            <p>Menjadi biro perjalanan premium terdepan yang menawarkan pengalaman tak terlupakan dan layanan personal di Asia Tenggara.</p>
+                        </div>
+                        <div class="mission-card">
+                            <h4>Misi:</h4>
+                            <ul>
+                                <li>Menyediakan paket perjalanan yang eksklusif dan terkurasi.</li>
+                                <li>Menjamin kepuasan pelanggan dengan pelayanan yang ramah dan profesional.</li>
+                                <li>Membangun kemitraan dengan penyedia layanan terbaik di seluruh dunia.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="profile" class="content-section profile-page">
+            <div class="content-inner">
+                <h2>Our Profile</h2>
+                <p class="section-subtitle">Didirikan pada tahun 2018, Lghani Travel berfokus pada perjalanan mewah dan petualangan yang disesuaikan. Kami menjunjung tinggi **Kualitas, Kepercayaan, dan Pelayanan Prima**.</p>
+                
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150/0b66ff/FFFFFF?text=CEO" alt="CEO" class="profile-pic">
+                        <h4>Faisal Ghani</h4>
+                        <p>CEO & Pendiri</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150/ff7a00/FFFFFF?text=Manager" alt="Manager" class="profile-pic">
+                        <h4>Aisha P.</h4>
+                        <p>Operation Manager</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150/0b66ff/FFFFFF?text=Specialist" alt="Specialist" class="profile-pic">
+                        <h4>Bima D.</h4>
+                        <p>Senior Travel Specialist</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="message" class="form-section">
+            <div class="content-inner">
+                <h2>Message Us</h2>
+                <div class="form-container">
+                    <form id="contactForm" class="contact-form">
+                        <label for="name">Nama Lengkap:</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap Anda" required>
+
+                        <label for="tanggal_lahir">Tanggal Lahir:</label>
+                        <input type="date" id="tanggal_lahir" name="tanggal_lahir" required>
+                        
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+
+                        <label for="phone">Nomor Telepon:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Hanya angka, contoh: 08123456789" required>
+
+                        <label>Jenis Kelamin:</label>
+                        <div class="radio-group">
+                            <input type="radio" id="male" name="gender" value="Pria" required>
+                            <label for="male">Pria</label>
+                            <input type="radio" id="female" name="gender" value="Wanita">
+                            <label for="female">Wanita</label>
+                        </div>
+
+                        <label for="message-text">Pesan / Inquiry:</label>
+                        <textarea id="message-text" name="message-text" rows="4" placeholder="Tanyakan tentang paket perjalanan, atau tinggalkan pesan" required></textarea>
+
+                        <button type="submit" id="submitBtn">Kirim Pesan</button>
+                    </form>
+
+                    <div class="form-output">
+                        <h3>Hasil Kiriman Form:</h3>
+                        <div id="formOutput">
+                            <p>Data yang divalidasi akan muncul di sini secara *real-time* setelah Anda mengirimkan formulir.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Lghani Travel | Developed by [Nama Anda] with Pure HTML, CSS, JS</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
