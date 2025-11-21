@@ -52,21 +52,33 @@ function showSlide(index) {
 function setupCarouselControls() {
     const prevBtn = document.querySelector('.prev-btn');
     const nextBtn = document.querySelector('.next-btn');
-
-    prevBtn.addEventListener('click', () => {
-        showSlide(currentSlide - 1);
-        resetAutoSlide(); // Reset timer saat diklik manual
-    });
-
-    nextBtn.addEventListener('click', () => {
-        showSlide(currentSlide + 1);
-        resetAutoSlide(); // Reset timer saat diklik manual
-    });
+    // Jika tombol prev/next tidak ada di template, jangan pasang listener
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            showSlide(currentSlide - 1);
+            resetAutoSlide(); // Reset timer saat diklik manual
+        });
+    }
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            showSlide(currentSlide + 1);
+            resetAutoSlide(); // Reset timer saat diklik manual
+        });
+    }
     
     // Atur Slideshow Otomatis
-    let autoSlideInterval = setInterval(() => {
-        showSlide(currentSlide + 1);
-    }, 5000); // Ganti slide setiap 5 detik
+    // Mulai auto-slide hanya jika ada container carousel atau setidaknya data tersedia
+    let autoSlideInterval = null;
+    try {
+        if (carouselContainer || headquarterData.length > 0) {
+            autoSlideInterval = setInterval(() => {
+                showSlide(currentSlide + 1);
+            }, 5000); // Ganti slide setiap 5 detik
+        }
+    } catch (e) {
+        // jangan biarkan error kecil memutus eksekusi utama
+        console.warn('Carousel auto-slide disabled:', e);
+    }
 
     // Fungsi reset timer
     function resetAutoSlide() {
