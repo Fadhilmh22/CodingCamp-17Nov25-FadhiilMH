@@ -98,7 +98,8 @@ h1, h2, h3, h4 {
     transform: translateY(-1px);
 }
 
-.socials { display:flex; gap:10px }
+.socials { display:flex; gap:10px 
+}
 .social-btn {
     width: 32px; height: auto;
     display: inline-flex;
